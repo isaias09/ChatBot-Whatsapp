@@ -1,0 +1,24 @@
+{
+  "info": {
+    "nombre": "La Cocina de la Madre",
+    "telefono": "809-858-4416",
+    "direccion": "Benito Moncion #30, La Vega",
+    "instagram": "https://www.instagram.com/lacocinadelamadre.rd/",
+    "horario": "8:00 AM - 8:00 PM"
+  },
+  "menu_dia": [
+    {"id": 1, "nombre": "Arroz + pollo guisado", "precio": 250},
+    {"id": 2, "nombre": "Arroz + carne de res", "precio": 300},
+    {"id": 3, "nombre": "Moro + pollo al horno", "precio": 280}
+  ],
+  "a_la_carta": [
+    {"id": 1, "nombre": "Pechuga a la plancha", "precio": 350},
+    {"id": 2, "nombre": "Chuleta frita", "precio": 300},
+    {"id": 3, "nombre": "Hamburguesa completa", "precio": 250}
+  ],
+  "bebidas": [
+    {"id": 1, "nombre": "Refresco", "precio": 75},
+    {"id": 2, "nombre": "Jugo natural", "precio": 100},
+    {"id": 3, "nombre": "Agua", "precio": 50}
+  ]
+}
